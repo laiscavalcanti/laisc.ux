@@ -1,5 +1,5 @@
 // Import images
-import Image1 from '../images/ui-project-1.jpg';
+import Image1 from '../images/img1.png';
 import Image2 from '../images/web-project-2.jpg';
 import Image3 from '../images/mobile-project-2.jpg';
 import Image4 from '../images/mobile-project-1.jpg';
@@ -16,9 +16,9 @@ import {
 
 export const singleProjectData = {
 	ProjectHeader: {
-		title: 'Project Management UI',
-		publishDate: 'Jul 26, 2021',
-		tags: 'UI / Frontend',
+		title: 'Identificação de Padrões Criminais com IA em BOs',
+		publishDate: 'Jul - Current, 2023',
+		tags: 'Pesquisa / Prototipação',
 	},
 	ProjectImages: [
 		{
@@ -26,54 +26,40 @@ export const singleProjectData = {
 			title: 'Kabul Project Management UI',
 			img: Image1,
 		},
-		{
-			id: 2,
-			title: 'Kabul Project Management UI',
-			img: Image2,
-		},
-		{
-			id: 3,
-			title: 'Kabul Project Management UI',
-			img: Image3,
-		},
+		
 	],
 	ProjectInfo: {
-		ClientHeading: 'About Client',
+		ClientHeading: 'Sobre o cliente',
 		CompanyInfo: [
 			{
 				id: 1,
-				title: 'Name',
-				details: 'Company Ltd',
+				title: 'Cliente',
+				details: 'Polícia Civil de Minas Gerais - Superintendência de Inteligência e Informação Policial.',
 			},
 			{
 				id: 2,
-				title: 'Services',
-				details: 'UI Design & Frontend Development',
+				title: 'Serviços',
+				details: 'Pesquisa, Protótipo, Testes',
 			},
 			{
 				id: 3,
 				title: 'Website',
-				details: 'https://company.com',
+				details: 'https://seed.mg.gov.br/',
 			},
-			{
-				id: 4,
-				title: 'Phone',
-				details: '555 8888 888',
-			},
+			
 		],
-		ObjectivesHeading: 'Objective',
+		ObjectivesHeading: 'Objetivo',
 		ObjectivesDetails:
-			'Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, natus! Quibusdam enim quod in esse, mollitia molestias incidunt quas ipsa accusamus veniam.',
+			'Utilizamos IA para identificar e prevenir crimes por meio de análise de boletins de ocorrência.',
 		Technologies: [
 			{
 				title: 'Tools & Technologies',
 				techs: [
-					'HTML',
-					'CSS',
-					'JavaScript',
-					'Vue.js',
-					'TailwindCSS',
-					'AdobeXD',
+					'Figma',
+					'Miro',
+					'Figjam',
+					'Notion',
+					
 				],
 			},
 		],
@@ -93,11 +79,16 @@ export const singleProjectData = {
 				id: 3,
 				details:
 					'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil vel illum asperiores dignissimos cumque quibusdam et fugiat voluptatem nobis suscipit explicabo, eaque consequatur nesciunt, fugit eligendi corporis laudantium adipisci soluta?',
-			},
+			},	
 			{
 				id: 4,
 				details:
 					'Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil vel illum asperiores dignissimos cumque quibusdam et fugiat voluptatem nobis suscipit explicabo, eaque consequatur nesciunt, fugit eligendi corporis laudantium adipisci soluta? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Incidunt totam dolorum, ducimus obcaecati, voluptas facilis molestias nobis ut quam natus similique inventore excepturi optio ipsa deleniti fugit illo. Unde, amet! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsum illo necessitatibus perspiciatis! Aperiam perferendis labore temporibus, eos culpa corporis recusandae quas, fuga voluptatibus nesciunt odit libero tenetur neque consequatur ea.',
+			},
+			{
+				id: 5,
+				title: 'Kabul Project Management UI',
+				img: Image1,
 			},
 		],
 		SocialSharingHeading: 'Share This',

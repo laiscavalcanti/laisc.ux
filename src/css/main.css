@@ -63,6 +63,7 @@ abbr:where([title]) {
   text-decoration: underline dotted;
 }
 
+
 /*
 Remove the default font size and weight for headings.
 */
@@ -312,7 +313,7 @@ textarea {
 input::placeholder,
 textarea::placeholder {
   opacity: 1; /* 1 */
-  color: #9ca3af; /* 2 */
+  color: #111111; /* 2 */
 }
 
 /*
@@ -356,7 +357,7 @@ Constrain images and videos to the parent width and preserve their intrinsic asp
 img,
 video {
   max-width: 100%;
-  height: auto;
+  
 }
 
 /*
@@ -736,7 +737,11 @@ Ensure the default browser behavior of the `hidden` attribute.
 }
 .bg-indigo-500 {
   --tw-bg-opacity: 1;
-  background-color: rgb(99 102 241 / var(--tw-bg-opacity));
+  background-color: #FF69B4;
+}
+.bg-button {
+  --tw-bg-opacity: 1;
+  background-color: #20b2aa;
 }
 .bg-gray-600 {
   --tw-bg-opacity: 1;
@@ -929,7 +934,7 @@ Ensure the default browser behavior of the `hidden` attribute.
 }
 .text-gray-500 {
   --tw-text-opacity: 1;
-  color: rgb(107 114 128 / var(--tw-text-opacity));
+  color: #111111;
 }
 .text-gray-400 {
   --tw-text-opacity: 1;
@@ -939,6 +944,7 @@ Ensure the default browser behavior of the `hidden` attribute.
   --tw-text-opacity: 1;
   color: rgb(229 231 235 / var(--tw-text-opacity));
 }
+
 .shadow-lg {
   --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
   --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
@@ -980,7 +986,7 @@ Ensure the default browser behavior of the `hidden` attribute.
 }
 .hover\:bg-indigo-600:hover {
   --tw-bg-opacity: 1;
-  background-color: rgb(79 70 229 / var(--tw-bg-opacity));
+  background-color: #191970;
 }
 .hover\:bg-ternary-dark:hover {
   --tw-bg-opacity: 1;
@@ -993,6 +999,10 @@ Ensure the default browser behavior of the `hidden` attribute.
 .hover\:bg-gray-100:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(243 244 246 / var(--tw-bg-opacity));
+}
+.hover\:bg-salmon-100:hover {
+  --tw-bg-opacity: 1;
+  background-color: #fa7f72;
 }
 .hover\:text-indigo-500:hover {
   --tw-text-opacity: 1;
@@ -1051,17 +1061,32 @@ Ensure the default browser behavior of the `hidden` attribute.
   --tw-border-opacity: 1;
   border-color: rgb(16 45 68 / var(--tw-border-opacity));
 }
+.dark .dark\:border-secondary-dark2 {
+  border-color: #ffffe0;
+}
 .dark .dark\:border-primary-dark {
   --tw-border-opacity: 1;
   border-color: rgb(13 36 56 / var(--tw-border-opacity));
 }
 .dark .dark\:bg-primary-dark {
   --tw-bg-opacity: 1;
-  background-color: rgb(13 36 56 / var(--tw-bg-opacity));
+  background-color: #292322;
 }
 .dark .dark\:bg-ternary-dark {
   --tw-bg-opacity: 1;
-  background-color: rgb(30 56 81 / var(--tw-bg-opacity));
+  background-color: #ffc500;
+}
+.dark .dark\:bg-ternary-dark-2 {
+  --tw-bg-opacity: 1;
+  background-color: #191970;
+}
+.dark .dark\:bg-ternary-dark-3 {
+  --tw-bg-opacity: 1;
+  background-color: #fa7f72;
+}
+.dark .dark\:bg-ternary-dark-4 {
+  --tw-bg-opacity: 1;
+  background-color: #20b2aa;
 }
 .dark .dark\:bg-gray-200 {
   --tw-bg-opacity: 1;
@@ -1081,6 +1106,10 @@ Ensure the default browser behavior of the `hidden` attribute.
 .dark .dark\:text-ternary-light {
   --tw-text-opacity: 1;
   color: rgb(246 247 248 / var(--tw-text-opacity));
+}
+.dark .dark\:text-ternary-light2 {
+  --tw-text-opacity: 1;
+  color: #111111;
 }
 .dark .dark\:text-secondary-dark {
   --tw-text-opacity: 1;

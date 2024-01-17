@@ -3,17 +3,17 @@ import { FiPhone, FiMapPin, FiMail } from 'react-icons/fi';
 const contacts = [
 	{
 		id: 1,
-		name: 'Your Address, Your City, Your Country',
+		name: 'São Paulo, SP, Brasil',
 		icon: <FiMapPin />,
 	},
 	{
 		id: 2,
-		name: 'email@domain.com',
+		name: 'cavalcantislais@gmail.com',
 		icon: <FiMail />,
 	},
 	{
 		id: 3,
-		name: '555 8888 888',
+		name: '+5582996204654',
 		icon: <FiPhone />,
 	},
 ];
@@ -21,9 +21,9 @@ const contacts = [
 const ContactDetails = () => {
 	return (
 		<div className="w-full lg:w-1/2">
-			<div className="text-left max-w-xl px-6">
+			<div className="text-left max-w-xl px-2">
 				<h2 className="font-general-medium text-2xl text-primary-dark dark:text-primary-light mt-12 mb-8">
-					Contact details
+					Contato
 				</h2>
 				<ul className="font-general-regular">
 					{contacts.map((contact) => (

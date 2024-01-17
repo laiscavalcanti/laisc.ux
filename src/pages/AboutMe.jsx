@@ -1,6 +1,7 @@
 import AboutMeBio from '../components/about/AboutMeBio';
 import AboutCounter from '../components/about/AboutCounter';
 import AboutClients from '../components/about/AboutClients';
+import ContactDetails from '../components/contact/ContactDetails';
 import { AboutMeProvider } from '../context/AboutMeContext';
 import { motion } from 'framer-motion';
 
@@ -14,6 +15,7 @@ const About = () => {
 				className="container mx-auto"
 			>
 				<AboutMeBio />
+				<ContactDetails />
 			</motion.div>
 
 			{/** Counter without paddings */}
@@ -24,7 +26,7 @@ const About = () => {
 			>
 				<AboutCounter />
 			</motion.div>
-
+			
 			<motion.div
 				initial={{ opacity: 0 }}
 				animate={{ opacity: 1, delay: 1 }}
@@ -32,6 +34,7 @@ const About = () => {
 				className="container mx-auto"
 			>
 				<AboutClients />
+			
 			</motion.div>
 		</AboutMeProvider>
 	);
