@@ -50,14 +50,36 @@ const AppBanner = () => {
           className="flex justify-center sm:block"
         >
           <a
-            download="Stoman-Resume.pdf"
+            download="cv-lais-sousa-ux.pdf"
             href="/files/cv-lais-sousa-ux.pdf"
-            className="font-general-medium flex justify-center items-center w-36 sm:w-48 mt-12 mb-6 sm:mb-0 text-lg border border-indigo-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-lg bg-button focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
+            className="font-general-medium flex justify-center items-center w-36 sm:w-48 mt-12 mb-6 sm:mb-6 text-lg border border-indigo-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-lg bg-button focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
             aria-label="Download Resume"
           >
-            <FiArrowDownCircle className="mr-2 sm:mr-3 h-5 w-5 sn:w-6 sm:h-6 duration-100"></FiArrowDownCircle>
+            <FiArrowDownCircle className="mr-2 sm:mr-3 h-5 w-5 sm:w-6 sm:h-6 duration-100"></FiArrowDownCircle>
             <span className="text-sm sm:text-lg font-general-medium duration-100 ">
               Download CV
+            </span>
+          </a>
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{
+            ease: "easeInOut",
+            duration: 0.9,
+            delay: 0.3,
+          }}
+          className="flex justify-center sm:block"
+        >
+          <a
+            download="cv-lais-sousa-ux.pdf"
+            href="/files/cv-lais-sousa-ux.pdf"
+            className="font-general-medium flex justify-center items-center w-72 sm:w-72 sm:mt-6 mb-6 sm:mb-0 text-lg border border-indigo-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-lg btn-yellow focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
+            aria-label="Carta de Recomendação"
+          >
+            <FiArrowDownCircle className="mr-2 sm:mr-3 h-5 w-5 sm:w-6 sm:h-6 duration-100"></FiArrowDownCircle>
+            <span className="text-sm sm:text-lg font-general-medium duration-100 ">
+              Carta de Recomendação
             </span>
           </a>
         </motion.div>

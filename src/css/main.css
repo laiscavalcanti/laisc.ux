@@ -731,6 +731,11 @@ Ensure the default browser behavior of the `hidden` attribute.
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity));
 }
+.dark .dark\:bg-card-secondary-dark {
+  --tw-bg-opacity: 01;
+  background-color: rgb(17 17 17 / var(--tw-bg-opacity));
+  
+}
 .bg-black {
   --tw-bg-opacity: 1;
   background-color: rgb(0 0 0 / var(--tw-bg-opacity));
@@ -1003,6 +1008,9 @@ Ensure the default browser behavior of the `hidden` attribute.
 .hover\:bg-salmon-100:hover {
   --tw-bg-opacity: 1;
   background-color: #fa7f72;
+}
+.btn-yellow{
+  background-color: #B4FF7D;
 }
 .hover\:text-indigo-500:hover {
   --tw-text-opacity: 1;

@@ -19,20 +19,20 @@ const ProjectInfo = () => {
       className=" mx-auto  sm:mt-10"
     >
       <div className="block sm:flex gap-0 sm:gap-10 mt-14">
-        <div className="sm:w-1/4 text-left">
+        <div className="sm:w-1/4 sm:h-full h-full rounded-md sm:px-2 px-8 pt-8 text-left dark:bg-card-secondary-dark sm:bg-card-secondary-dark">
           {/* Single project client details */}
-          <div className="mb-7">
-            <p className="font-general-regular text-2xl font-semibold text-secondary-dark dark:text-secondary-light mb-2">
+          <div className="mb-7  py-8">
+            <p className="font-general-regular mp-8 mb-4 sm:text-base text-2xl font-semibold text-secondary-dark dark:text-ternary-light  mt-4">
               {singleProjectData.ProjectInfo.ClientHeading}
             </p>
             <ul className="leading-loose">
               {singleProjectData.ProjectInfo.CompanyInfo.map((info) => {
                 return (
                   <li
-                    className="font-general-regular text-ternary-dark dark:text-ternary-light"
+                    className="font-general-regular py-8 text-ternary-dark dark:text-ternary-light"
                     key={info.id}
                   >
-                    <span className="font-bold ">{info.title}: </span>
+                    <span className="font-bold py-8 ">{info.title}: </span>
                     <a
                       className={
                         info.title === "Website" || info.title === "Phone"
@@ -61,7 +61,7 @@ const ProjectInfo = () => {
 
           {/* Single project technologies */}
           <div className="mb-7">
-            <p className="font-general-regular text-2xl font-semibold text-ternary-dark dark:text-ternary-light mb-2">
+            <p className="font-general-regular text-2xl sm:text-base font-semibold text-ternary-dark dark:text-ternary-light mb-2">
               {singleProjectData.ProjectInfo.Technologies[0].title}
             </p>
             <p className="font-general-regular text-primary-dark dark:text-ternary-light">
@@ -94,10 +94,10 @@ const ProjectInfo = () => {
 
         {/*  Single project right section */}
         <div className="w-full sm:w-2/3 text-left mt-10 sm:mt-0">
-          <p className="font-general-regular text-primary-dark dark:text-primary-light text-2xl font-bold mb-7">
+          <p className="font-general-regular text-primary-dark dark:text-primary-light text-4xl font-bold mb-7">
             {singleProjectData.ProjectInfo.ProjectDetailsHeading}
           </p>
-          <p className="font-general-regular text-primary-dark dark:text-primary-light text-3xl font-bold mb-7">
+          <p className="font-general-regular text-primary-dark dark:text-primary-light text-3xl font-bold mb-7 sm:text-1xl">
             Como tudo começou
           </p>
 
@@ -124,16 +124,16 @@ const ProjectInfo = () => {
         </div>
       </div>
       <div>
-        <img
-          src={Exemple}
-          className="w-full h-20 rounded-xl cursor-pointer shadow-lg sm:shadow-none"
-          height={538}
-        />
+       
       </div>
       <section className="block sm:flex sm:gap-10 w-full">
       <div className="sm:w-1/4"></div>
       <div className="flex justify-end flex-col sm:w-2/3">
-        <p className="font-general-regular text-primary-dark dark:text-primary-light text-3xl font-bold mb-7">
+      <img
+          src={Exemple}
+          className="w-full h-12 rounded-xl  cursor-pointer shadow-lg sm:shadow-none"
+        />
+        <p className="font-general-regular mt-8 mb-4 text-primary-dark dark:text-primary-light text-3xl font-bold">
           Definição do Problema:
         </p>
         <p className="font-general-regular mb-5 text-lg text-ternary-dark dark:text-ternary-light">
@@ -149,11 +149,10 @@ const ProjectInfo = () => {
         <div>
         <img
           src={img4}
-          className="w-full h-20 rounded-xl cursor-pointer shadow-lg sm:shadow-none"
-          height={538}
+          className="w-full h-12 rounded-xl cursor-pointer shadow-lg sm:shadow-none"
         />
         </div>
-        <p className="font-general-regular text-primary-dark dark:text-primary-light text-3xl font-bold mb-7">
+        <p className="font-general-regular mt-8 mb-4 text-primary-dark dark:text-primary-light text-3xl font-bold mb-7">
           Design Thinking e Ideação:
         </p>
         <p className="font-general-regular mb-5 text-lg text-ternary-dark dark:text-ternary-light">
