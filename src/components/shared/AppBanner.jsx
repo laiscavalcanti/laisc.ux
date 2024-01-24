@@ -73,7 +73,7 @@ const AppBanner = () => {
         >
           <a
             download="cv-lais-sousa-ux.pdf"
-            href="/files/cv-lais-sousa-ux.pdf"
+            href="/files/Carta_de_recomendacao_-_Lais_Cavalcante.pdf"
             className="font-general-medium flex justify-center items-center w-72 sm:w-72 sm:mt-6 mb-6 sm:mb-0 text-lg border border-indigo-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-lg btn-yellow focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
             aria-label="Carta de Recomendação"
           >
