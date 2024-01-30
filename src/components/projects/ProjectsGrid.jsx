@@ -1,6 +1,7 @@
 import { useContext } from "react";
 import { FiSearch } from "react-icons/fi";
 import ProjectSingle from "./ProjectSingle";
+import ProjectSelfSingle from "./ProjectSelfSingle";
 import { ProjectsContext } from "../../context/ProjectsContext";
 import ProjectsFilter from "./ProjectsFilter";
 
@@ -116,11 +117,11 @@ const ProjectsGrid = () => {
               />
             ))
           : projects.map((project) => (
-              <ProjectSingle
+              <ProjectSelfSingle
                 title={project.title}
                 category={project.category}
                 image={project.img}
-                key={project.id}
+                url={project.id}
               />
             ))}
       </div>

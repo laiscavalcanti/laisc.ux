@@ -1,5 +1,5 @@
-import ProjectGallery from '../components/projects/ProjectGallery';
-import ProjectHeader from '../components/projects/ProjectHeader';
+import ProjectSelfGallery from '../components/projects/ProjectSelfGallery';
+import SelfSingleHeader from '../components/projects/ProjectSelfHeader';
 import ProjectRelatedProjects from '../components/projects/ProjectRelatedProjects';
 import ProjectSelfC from '../components/projects/ProjectSelfC';
 import { SingleProjectProvider } from '../context/SingleProjectContext';
@@ -18,10 +18,10 @@ const ProjectSelfCheckout = () => {
 			className="container mx-auto mt-5 sm:mt-10"
 		>
 			<SingleProjectProvider>
-				<ProjectHeader />
-				<ProjectGallery />
+				<SelfSingleHeader />
+				<ProjectSelfGallery />
 				<ProjectSelfC />
-				<ProjectRelatedProjects />
+			
 			</SingleProjectProvider>
 		</motion.div>
 	);

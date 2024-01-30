@@ -63,7 +63,7 @@ export const singleProjectData = {
 				],
 			},
 		],
-		ProjectDetailsHeading: 'Challenge',
+		ProjectDetailsHeading: 'Desafio',
 		ProjectDetails: [
 			{
 				id: 1,
