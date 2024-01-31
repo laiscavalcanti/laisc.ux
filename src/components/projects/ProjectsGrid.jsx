@@ -85,7 +85,7 @@ const ProjectsGrid = () => {
                   Pesquisa e Prototipação
                 </span>
                 <p className="text-xs font-medium text-ternary-dark dark:text-ternary-light2">
-                  cooming soon
+                  coming soon
                 </p>
               </div>
             </div>
