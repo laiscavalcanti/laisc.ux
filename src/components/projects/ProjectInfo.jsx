@@ -2,6 +2,9 @@ import { useContext } from "react";
 import SingleProjectContext from "../../context/SingleProjectContext";
 import Exemple from "../../images/img2.png";
 import img4 from "../../images/img4.png";
+import img2 from "../../images/img1-3.jpg";
+import img3 from "../../images/img1-4.png";
+import gif from "../../images/gif1.gif";
 import { motion } from "framer-motion";
 
 const ProjectInfo = () => {
@@ -108,12 +111,13 @@ const ProjectInfo = () => {
             por meio do poder do Processamento de Linguagem Natural (NLP)
             organizado pelo Seed Gov. O objetivo do projeto é desafiar Startups
             a criar uma solução que preveja crimes utilizando o texto de campo
-            aberto dos Boletins de Ocorrência.
+            aberto dos Boletins de Ocorrência das delegacias de Minas Gerias.
           </p>
           <p className="font-general-regular mb-5 text-lg text-ternary-dark dark:text-ternary-light">
             Fui contratada como UX designer por uma Startup que se inscreveu no
             projeto e foi selecionada. Diante do desafio, a empresa entendeu que
-            um profissional de UX era necessário para criar uma solução.
+            um profissional de UX era necessário para criar uma solução. O projeto foi promovido pelo SEED GOV MG e está em andamento no presente momento.
+            O SEED GOV de Minas Gerais quer trazer inovação aos processos dos serviços públicos do estado.
           </p>
           <p className="font-general-regular mb-5 text-lg text-ternary-dark dark:text-ternary-light">
             Este projeto representa um processo abrangente de design de UX que
@@ -137,14 +141,13 @@ const ProjectInfo = () => {
           Definição do Problema:
         </p>
         <p className="font-general-regular mb-5 text-lg text-ternary-dark dark:text-ternary-light">
-          A jornada de UX começou com uma pesquisa minuciosa e entrevistas com
-          Stakeholders - time formado por Delegados, Investigadores e Estáticos
+          A jornada de UX começou com uma pesquisa minuciosa e entrevistas com os
+          Stakeholders - um time formado por Delegados, Investigadores e Estatísticos
           - que estão à frente do projeto. Lidando com usuários diversos,
           incluindo investigadores, detetives e estatísticos, era crucial obter
-          insights sobre seus pontos problemáticos únicos e requisitos. Esse
-          processo revelou o desafio de extrair informações acionáveis dos
-          textos narrativos não estruturados encontrados nos relatórios de
-          incidentes policiais. Nessa primeira etapa, tivemos apenas 50 dias.
+          insights sobre seus pontos problemáticos numa investigação policial através do BO. Esse
+          processo revelou o desafio de extrair informações relevantes encontrados no campo aberto dos 
+          Boletins (em que a vitima relata o crime para o delegado e o escrivão). Nessa primeira etapa, tivemos apenas 50 dias.
         </p>
         <div>
         <img
@@ -163,6 +166,10 @@ const ProjectInfo = () => {
           transformar a análise de dados complexos em uma experiência amigável
           ao usuário.
         </p>
+        <img
+          src={img2}
+          className="w-full h-12 rounded-xl mb-4  cursor-pointer shadow-lg sm:shadow-none"
+        />
         <p className="font-general-regular text-primary-dark dark:text-primary-light text-3xl font-bold mb-7">
           Prototipagem e Testes:
         </p>
@@ -173,7 +180,10 @@ const ProjectInfo = () => {
           da polícia, para coletar feedback e fazer melhorias iterativas. Os
           testes de usuário forneceram informações valiosas que orientaram o
           processo de design.
+          Nesse ponto, foi super importante a tese da Paula Torres de testar e testar rápido.
+          Tinha uma reunião semanal com um policial civil para testar a solução, colher feedbacks, anotar ponteciais pontos de atenção, e outras coisas que surgiam na conversa.
         </p>
+       
         <p className="font-general-regular text-primary-dark dark:text-primary-light text-3xl font-bold mb-7">
           Integração de Dados e Implementação:
         </p>
@@ -186,17 +196,21 @@ const ProjectInfo = () => {
           um profundo entendimento tanto do design de UX quanto da ciência de
           dados.
         </p>
+        <img
+          src={img3}
+          className="w-full h-12 rounded-xl mb-4  cursor-pointer shadow-lg sm:shadow-none"
+        />
         <p className="font-general-regular text-primary-dark dark:text-primary-light text-3xl font-bold mb-7">
           Desafios Superados:
         </p>
         <p className="font-general-regular mb-5 text-lg text-ternary-dark dark:text-ternary-light">
-          Um dos desafios mais significativos foi lidar com a natureza não
+          Um dos desafios mais significativos que tivemos foi lidar com a natureza não
           estruturada do texto narrativo nos relatórios policiais. Projetar uma
           solução que pudesse extrair informações-chave com precisão desses
-          dados não estruturados foi uma tarefa substancial. Além disso,
+          dados não estruturados foi uma tarefa complexa, pois não existe padrão. A vitima fala, o escrivão redige da forma como está ouvindo, ou seja, muitos Boletins eram muito dificieis do Modelo extrair informações valiosas para as análises. Além disso,
           garantir que a interface fosse amigável para indivíduos com diferentes
           níveis de conhecimento técnico dentro da aplicação da lei apresentou
-          outro desafio.
+          outro desafio. Porém, com a evolução semanal do protótipo, criei um protótipo adequado ao público.
         </p>
         <p className="font-general-regular text-primary-dark dark:text-primary-light text-3xl font-bold mb-7">
           Resultados e Impacto:
@@ -204,20 +218,22 @@ const ProjectInfo = () => {
         <p className="font-general-regular mb-5 text-lg text-ternary-dark dark:text-ternary-light">
           O projeto passou de fase. O trabalho terá continuidade e a solução
           continuará sendo aprimorada. A solução final, um sistema amigável
-          movido por NLP, teve um impacto profundo nas agências de aplicação da
-          lei. Permite aos investigadores extrair informações acionáveis dos
-          relatórios de incidentes de maneira eficiente, acelerando
-          investigações e aprimorando a segurança pública como um todo.
+          movido por NLP, teve um relevante no processo de trabalho pois os Stakeholders conseguiram identificar valor na solução: encontraram padrões de crimes e os ajudaram a investigar várias quadrilhas que comentem golpes digitais. Permite aos investigadores extrair informações acionáveis dos
+          Assim, acelerando investigações e aprimorando a segurança pública de Minas Gerais.
         </p>
+        <img
+          src={gif}
+          className="w-full h-12 rounded-xl mb-4 cursor-pointer shadow-lg sm:shadow-none"
+        />
         <p className="font-general-regular text-primary-dark dark:text-primary-light text-3xl font-bold mb-7">
           Conclusão:
         </p>
         <p className="font-general-regular mb-5 text-lg text-ternary-dark dark:text-ternary-light">
-          Este projeto de UX exemplifica o poder do pensamento de design
-          centrado no usuário e inovação. Demonstra como os princípios de UX
+          Este projeto me trouxe mais poder ao meu  processo e pensamento de design
+          centrado no usuário somado à inovação que a PNL traz ao Serviço Público Brasileiro. Demonstra como os princípios de UX
           podem ser aplicados para resolver desafios do mundo real e resultar em
           uma solução que melhora a vida e o trabalho dos profissionais da
-          segurança civil.
+          segurança civil do Brasil.
         </p>
       </div>
       </section>

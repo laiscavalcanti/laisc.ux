@@ -9,7 +9,7 @@ const Home = () => {
 		<div className="container mx-auto">
 			<AppBanner/>
 
-			{/*<ProjectsProvider>
+			<ProjectsProvider>
 				<ProjectsGrid />
 			</ProjectsProvider>
 
@@ -21,7 +21,7 @@ const Home = () => {
 				>
 					<Button title="Mais projetos" />
 				</Link>
-	</div>*/}
+	</div>
 		</div>
 	);
 };
