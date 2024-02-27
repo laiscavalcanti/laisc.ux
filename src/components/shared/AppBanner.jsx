@@ -95,7 +95,7 @@ const AppBanner = () => {
             </span>
           </a>
         </motion.div>
-        <div className=" w-full mt-8 sm:w-full dark:bg-card-icon light:bg-card-icon rounded-lg">
+        <div className=" w-full md:hidden mt-8 sm:w-full dark:bg-card-icon light:bg-card-icon rounded-lg">
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -104,7 +104,7 @@ const AppBanner = () => {
               duration: 0.9,
               delay: 0.3,
             }}
-            className="flex flex-row justify-between w-full sm:block dark:bg-card-icon light:bg-card-icon rounded-lg"
+            className="flex flex-row md:hidden  justify-between w-full sm:block dark:bg-card-icon light:bg-card-icon rounded-lg"
           >
             <div className="flex flex-row justify-between p-2 items-center">
               <img
