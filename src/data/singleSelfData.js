@@ -1,6 +1,5 @@
 // Import images
 import Image1 from '../images/img1.png';
-import Image2 from '../images/web-project-2.jpg';
 import Image3 from '../images/mobile-project-2.jpg';
 import Image4 from '../images/mobile-project-1.jpg';
 import Image5 from '../images/web-project-1.jpg';

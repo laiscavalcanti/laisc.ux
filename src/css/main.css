@@ -736,6 +736,23 @@ Ensure the default browser behavior of the `hidden` attribute.
   background-color: rgb(17 17 17 / var(--tw-bg-opacity));
   
 }
+
+.light .light\:bg-card-secondary-dark {
+  --tw-bg-opacity: 0.5;
+  background-color: rgb(17 17 17 / var(--tw-bg-opacity));
+}
+
+.light .light\:bg-card-icon {
+  --tw-bg-opacity: 0.8;
+  background-color: rgb(75 65 63 / var(--tw-bg-opacity));
+}
+
+.dark .dark\:bg-card-icon {
+  --tw-bg-opacity: 0.8;
+  background-color: rgb(75 65 63/ var(--tw-bg-opacity));
+}
+
+
 .bg-black {
   --tw-bg-opacity: 1;
   background-color: rgb(0 0 0 / var(--tw-bg-opacity));

@@ -1,6 +1,6 @@
 import { useContext } from "react";
 import Image1 from "../../images/img1-2.png";
-import Image2 from "../../images/img3.png";
+import Image2 from "../../images/mockup.png";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import ProjectSingle from "./ProjectSingle";
@@ -23,7 +23,7 @@ const ProjectsGrid = () => {
     <section className="py-5 sm:py-10 mt-5 sm:mt-10">
       <div className="text-center">
         <p
-          className="font-general-medium text-2xl sm:text-4xl mb-1 text-ternary-dark dark:text-ternary-light
+          className="font-general-medium sm:text-4xl mb-1 text-ternary-dark dark:text-ternary-light
 				"
         >
           Projetos
@@ -45,24 +45,21 @@ const ProjectsGrid = () => {
           <Link to="/projects/single-project" aria-label="Single Project">
             <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
               <div>
-                <img src={Image1} className="rounded-t-xl border-none" />
+                <img src={Image1} height={320} width={400} className="rounded-t-xl border-none" />
               </div>
               <div className="text-center px-4 py-6">
-                <p className="font-general-medium text-lg md:text-xl sm:text-xl text-ternary-dark dark:text-ternary-light2 mb-2">
+                <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
                   Identificação de Padrões Criminais com IA em BOs
                 </p>
                 <span className="text-lg text-ternary-dark dark:text-ternary-light2">
                   Pesquisa e Prototipação
                 </span>
-               <br></br>
-               <br></br>
-          
               </div>
             </div>
           </Link>
         </motion.div>
-
-        
+ 
+           
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1, delay: 1 }}
@@ -72,26 +69,23 @@ const ProjectsGrid = () => {
             delay: 0.15,
           }}
         >
-          <Link to="/" aria-label="Single Project">
+          <Link to="/projects/self-checkout" aria-label="Single Project">
             <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
               <div>
-                <img src={Image2} className="rounded-t-xl border-none" />
+                <img src={Image2} height={320} className="rounded-t-xl border-none" />
               </div>
               <div className="text-center px-4 py-6">
-                <p className="font-general-medium text-lg md:text-xl sm:text-xl text-ternary-dark dark:text-ternary-light2 mb-2">
-                Primeiro carrinho para Alura para Empresas
+                <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
+                Reestruturação do site para o Instituto de Geociências da UFMG
                 </p>
                 <span className="text-lg text-ternary-dark dark:text-ternary-light2">
                   Pesquisa e Prototipação
                 </span>
-                <p className="text-xs font-medium text-ternary-dark dark:text-ternary-light2">
-                  coming soon
-                </p>
+               
               </div>
             </div>
           </Link>
         </motion.div>
-       
       </div>
     </section>
   );

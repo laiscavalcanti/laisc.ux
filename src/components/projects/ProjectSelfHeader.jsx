@@ -1,31 +1,27 @@
-import { useContext } from 'react';
-import { FiClock, FiTag } from 'react-icons/fi';
-import SingleSelfContext from '../../context/SingleSelfContext';
+import { FiClock, FiTag } from "react-icons/fi";
 
 const SelfSingleHeader = () => {
-	const { singleSelfData } = useContext(SingleSelfContext);
-
-	return (
-		<div>
-			<p className="font-general-medium text-left text-3xl sm:text-4xl font-bold text-primary-dark dark:text-primary-light mt-14 sm:mt-20 mb-7">
-				{singleSelfData.SelfHeader.title}
-			</p>
-			<div className="flex">
-				<div className="flex items-center mr-10">
-					<FiClock className="text-lg text-ternary-dark dark:text-ternary-light" />
-					<span className="font-general-regular ml-2 leading-none text-primary-dark dark:text-primary-light">
-						{singleSelfData.SelfHeader.publishDate}
-					</span>
-				</div>
-				<div className="flex items-center">
-					<FiTag className="text-lg text-ternary-dark dark:text-ternary-light" />
-					<span className="font-general-regular ml-2 leading-none text-primary-dark dark:text-primary-light">
-						{singleSelfData.SelfHeader.tags}
-					</span>
-				</div>
-			</div>
-		</div>
-	);
+  return (
+    <div>
+      <p className="font-general-medium text-left text-3xl sm:text-4xl font-bold text-primary-dark dark:text-primary-light mt-14 sm:mt-20 mb-7">
+        Instituto de Geociências da UFMG
+      </p>
+      <div className="flex">
+        <div className="flex items-center mr-10">
+          <FiClock className="text-lg text-ternary-dark dark:text-ternary-light" />
+          <span className="font-general-regular ml-2 leading-none text-primary-dark dark:text-primary-light">
+            Fevereiro - Julho - 2023
+          </span>
+        </div>
+        <div className="flex items-center">
+          <FiTag className="text-lg text-ternary-dark dark:text-ternary-light" />
+          <span className="font-general-regular ml-2 leading-none text-primary-dark dark:text-primary-light">
+            UI/Figma/Prototipação
+          </span>
+        </div>
+      </div>
+    </div>
+  );
 };
 
 export default SelfSingleHeader;

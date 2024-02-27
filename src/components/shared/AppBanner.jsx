@@ -2,6 +2,18 @@ import useThemeSwitcher from "../../hooks/useThemeSwitcher";
 import { FiArrowDownCircle } from "react-icons/fi";
 import developerLight from "../../images/me22.jpg";
 import developerDark from "../../images/me22.jpg";
+import figma from "../../images/figma.png";
+import notion from "../../images/notion.png";
+import powerbi from "../../images/powerbi.png";
+import webflow from "../../images/webflow.png";
+import css from "../../images/css.png";
+import html from "../../images/html.png";
+import figjam from "../../images/figjam1.png";
+import dove from "../../images/dove.png";
+import hotjar from "../../images/hj.png";
+import js from "../../images/js.png";
+import miro from "../../images/mirologo.jpg";
+import cu from "../../images/cu.png";
 import { motion } from "framer-motion";
 
 const AppBanner = () => {
@@ -12,9 +24,9 @@ const AppBanner = () => {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ ease: "easeInOut", duration: 0.9, delay: 0.2 }}
-      className="flex flex-col sm:justify-between items-center sm:flex-row mt-12 md:mt-2"
+      className="flex flex-col sm:justify-between items-center sm:flex-row mt-4 md:mt-2"
     >
-      <div className="w-full h-[4rem] md:w-1/3 text-left">
+      <div className="w-full  md:w-1/3 text-left">
         <motion.h1
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -83,8 +95,114 @@ const AppBanner = () => {
             </span>
           </a>
         </motion.div>
+        <div className=" w-full mt-8 sm:w-full dark:bg-card-icon light:bg-card-icon rounded-lg">
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{
+              ease: "easeInOut",
+              duration: 0.9,
+              delay: 0.3,
+            }}
+            className="flex flex-row justify-between w-full sm:block dark:bg-card-icon light:bg-card-icon rounded-lg"
+          >
+            <div className="flex flex-row justify-between p-2 items-center">
+              <img
+                src={figma}
+                width={25}
+                height={32}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg m-1"
+              ></img>
+              <img
+                src={notion}
+                width={32}
+                height={32}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+              <img
+                src={powerbi}
+                width={40}
+                height={45}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+                <img
+                src={figjam}
+                width={60}
+                height={25}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+            </div>
+            <div className="flex flex-row w-full justify-between p-2 items-center">
+            <img
+                src={webflow}
+                width={35}
+                height={25}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+            
+              <img
+                src={cu}
+                width={75}
+                height={20}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+              <img
+                src={hotjar}
+                width={70}
+                height={20}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+              <img
+                src={dove}
+                width={70}
+                height={20}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+            </div>
+            <div className="flex flex-row w-full justify-between p-2 items-center">
+              <img
+                src={css}
+                width={30}
+                height={40}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+              <img
+                src={html}
+                width={30}
+                height={40}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+               <img
+                src={js}
+                width={30}
+                height={30}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+              <img
+                src={miro}
+                width={70}
+                height={25}
+                alt="minha foto de rosto"
+                className="w-2/3 rounded-lg"
+              ></img>
+             
+            </div>
+          </motion.div>
+        </div>
       </div>
-      <div className="w-[400px] h-[600px]">
+
+      <div className="w-[300px] h-[500px]">
         <motion.div
           initial={{ opacity: 0, y: -180 }}
           animate={{ opacity: 1, y: 0 }}
