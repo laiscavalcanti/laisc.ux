@@ -50,7 +50,7 @@ const ProjectsGrid = () => {
               </div>
               <div className="text-center px-4 py-6">
                 <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
-                  Identificação de Padrões Criminais com IA em BOs
+                  Identificação de Padrões Criminais com IA em BOs para Governo de Minas Gerais
                 </p>
                 <span className="text-lg text-ternary-dark dark:text-ternary-light2">
                   Pesquisa e Prototipação
