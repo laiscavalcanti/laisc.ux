@@ -1,6 +1,7 @@
 import { useContext } from "react";
 import Image1 from "../../images/img1-2.png";
 import Image2 from "../../images/mockup.png";
+import Image3 from "../../images/alurabanks.png";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import ProjectSingle from "./ProjectSingle";
@@ -42,10 +43,10 @@ const ProjectsGrid = () => {
             delay: 0.15,
           }}
         >
-          <Link to="/projects/single-project" aria-label="Single Project">
+          <Link to="/projects/seed-gov-mg" aria-label="Single Project">
             <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
               <div>
-                <img src={Image1} height={320} width={400} className="rounded-t-xl border-none" />
+                <img src={Image1} height={280} width={400} className="rounded-t-xl border-none" />
               </div>
               <div className="text-center px-4 py-6">
                 <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
@@ -69,10 +70,10 @@ const ProjectsGrid = () => {
             delay: 0.15,
           }}
         >
-          <Link to="/projects/self-checkout" aria-label="Single Project">
+          <Link to="/projects/igc-ufmg" aria-label="Single Project">
             <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
               <div>
-                <img src={Image2} height={320} className="rounded-t-xl border-none" />
+                <img src={Image2} height={280} className="rounded-t-xl border-none" />
               </div>
               <div className="text-center px-4 py-6">
                 <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
@@ -86,6 +87,33 @@ const ProjectsGrid = () => {
             </div>
           </Link>
         </motion.div>
+   
+        { /* <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1, delay: 1 }}
+          transition={{
+            ease: "easeInOut",
+            duration: 0.7,
+            delay: 0.15,
+          }}
+        >
+            <Link to="/projects/single-project" aria-label="Single Project">
+            <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
+              <div>
+                <img src={Image3} height={280} width={400} className="rounded-t-xl border-none" />
+              </div>
+              <div className="text-center px-4 py-6">
+                <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
+                Projeto de um App para o Challenge UX/UI da Alura
+                </p>
+                <span className="text-lg text-ternary-dark dark:text-ternary-light2">
+                  Ensino, Pesquisa e Prototipação
+                </span>
+              </div>
+            </div>
+          </Link>
+        </motion.div>
+        */}
       </div>
     </section>
   );

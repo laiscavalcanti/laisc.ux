@@ -6,27 +6,27 @@ import Goin from "../images/brands/goin.png";
 
 import AluraP from "../images/brands/alurap.png";
 
-export const clientsHeading = "Some of the brands that trust me";
+export const clientsHeading = "Algumas empresas que confiam em mim";
 
 export const clientsData = [
   {
     id: 1,
-    title: "Amazon",
+    title: "UFMG",
     img: Ufmg,
   },
   {
     id: 2,
-    title: "Sony",
+    title: "Alura para Empresas",
     img: AluraP,
   },
   {
     id: 3,
-    title: "Adidas",
+    title: "GOIN",
     img: Goin,
   },
   {
     id: 4,
-    title: "FILA",
+    title: "Alura",
     img: Alura,
   },
 ];

@@ -24,9 +24,9 @@ const AppBanner = () => {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ ease: "easeInOut", duration: 0.9, delay: 0.2 }}
-      className="flex flex-col sm:justify-between items-center sm:flex-row mt-4 md:mt-2"
+      className="flex flex-col sm:justify-between items-center sm:flex-row mt-2"
     >
-      <div className="w-full  md:w-1/3 text-left">
+      <div className="w-full md:w-1/3 text-left">
         <motion.h1
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -50,6 +50,19 @@ const AppBanner = () => {
           className="font-general-medium mt-4 text-lg md:text-xl lg:text-2xl xl:text-3xl text-center sm:text-left leading-normal text-gray-500 dark:text-gray-200"
         >
           UX/UI e Web Designer
+        </motion.p>
+
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{
+            ease: "easeInOut",
+            duration: 0.9,
+            delay: 0.2,
+          }}
+          className="font-general-medium mt-2 text-xl md:text-xl lg:text-xl xl:text-xl text-center sm:text-left leading-normal text-gray-500 dark:text-gray-200"
+        >
+          com 5 anos de experiência
         </motion.p>
         <motion.div
           initial={{ opacity: 0 }}
@@ -95,6 +108,7 @@ const AppBanner = () => {
             </span>
           </a>
         </motion.div>
+       
         <div className=" w-full md:hidden mt-8 sm:w-full dark:bg-card-icon light:bg-card-icon rounded-lg">
           <motion.div
             initial={{ opacity: 0 }}
@@ -202,17 +216,17 @@ const AppBanner = () => {
         </div>
       </div>
 
-      <div className="w-[300px] h-[500px]">
+      <div className="w-[300px] h-[400px]">
         <motion.div
           initial={{ opacity: 0, y: -180 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ ease: "easeInOut", duration: 0.9, delay: 0.2 }}
-          className="w-2/3 sm:w-2/3 text-right float-right mt-8 sm:mt-0"
+          className="w-2/3 sm:w-2/3 text-right float-right sm:mt-0"
         >
           <img
             src={activeTheme === "dark" ? developerLight : developerDark}
             alt="minha foto de rosto"
-            className="w-2/3 rounded-lg"
+            className="w-2/3 rounded-lg h-[300px]"
           />
         </motion.div>
       </div>

@@ -28,11 +28,11 @@ function App() {
 							<Route path="/" element={<Home />} />
 							<Route path="projects" element={<Projects />} />
 							<Route
-								path="projects/single-project"
+								path="projects/seed-gov-mg"
 								element={<ProjectSingle />}
 							/>
 							<Route
-								path="projects/self-checkout"
+								path="projects/igc-ufmg"
 								element={<ProjectSelfCheckout />}
 							/>
 

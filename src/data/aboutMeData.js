@@ -1,22 +1,10 @@
 export const aboutMeData = [
   {
     id: 1,
-    bio: "Tenho um perfil multidisciplinar. Minha formação inicial foi em Letras - Português, mas logo percebi que minha verdadeira paixão estava na tecnologia. Isso me levou a iniciar uma jornada em Análise e Desenvolvimento de Sistemas, onde minha atenção foi conquistada pelo mundo do Front-end e do Design. Durante minha graduação em ADS, descobri que meu verdadeiro prazer estava em compreender e resolver os desafios dos usuários, em vez de apenas lidar com a estrutura tecnológica.",
+    bio: "Sou Laís Sousa e Designer UX/UI há 5 anos. Sou Formada em Análise e Desenvolvimento de Sistemas pela Universidade Estadual de Ciências e Saúde de Alagoas (UNCISAL) e também sou licenciada em Português pela Universidade Federal de Alagoas (UFAL).",
   },
   {
     id: 2,
-    bio: "Desde então, venho me aprimorando continuamente na área de Experiência do Usuário (UX), sempre buscando uma abordagem integrada que une diversas áreas da tecnologia.",
-  },
-  {
-    id: 3,
-    bio: "Outra grande paixão que floresceu ao longo da minha carreira foi a disposição para enfrentar desafios no âmbito do Front-end e do Design UX/UI. Isso me levou a participar de projetos variados que enriqueceram minha bagagem profissional.",
-  },
-  {
-    id: 4,
-    bio: "Minha trajetória inclui experiências valiosas em diferentes setores, incluindo setores , na área de TI, e o educacional. Essas experiências diversificadas me permitiram desenvolver uma visão abrangente e uma abordagem adaptável aos problemas.",
-  },
-  {
-    id: 5,
-    bio: "Atualmente, atuo como Product Designer na equipe de Design UX/UI na Alura, onde sou responsável por criar fluxos, conduzir testes, definir regras de negócios e conduzir pesquisas para a Alura para Empresas. Meu compromisso é impulsionar a excelência na experiência do usuário e contribuir para o sucesso da empresa.",
+    bio: "Na Alura, faço parte do time de Design UX/UI, onde crio fluxos, testes, regras de negócios e pesquisas para a Alura para Empresas focada em B2B, um produto voltado para empresas que querem capacitar seus colaboradores em tecnologia. Tenho um perfil multidisciplinar e apaixonado por resolver problemas dos usuários, integrando as áreas de UX, front-end e design. Além disso, tenho experiência em setor público, tendo trabalhado como estagiária de tecnologia da informação na agência de licitação do Governo de Alagoas - AMGESP e como Designer UX em um projeto do SEED GOV para a pasta de segurança do Governo de Minas Gerais. Meu objetivo é continuar aprendendo e evoluindo na área de UX e Produto, contribuindo para projetos que gerem impacto positivo nas empresas e na sociedade.",
   },
 ];
