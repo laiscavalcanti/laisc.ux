@@ -88,7 +88,7 @@ const ProjectsGrid = () => {
           </Link>
         </motion.div>
    
-        { /* <motion.div
+        <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1, delay: 1 }}
           transition={{
@@ -97,7 +97,7 @@ const ProjectsGrid = () => {
             delay: 0.15,
           }}
         >
-            <Link to="/projects/single-project" aria-label="Single Project">
+            <Link to="/projects/challenge-alura" aria-label="Single Project">
             <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
               <div>
                 <img src={Image3} height={280} width={400} className="rounded-t-xl border-none" />
@@ -113,7 +113,6 @@ const ProjectsGrid = () => {
             </div>
           </Link>
         </motion.div>
-        */}
       </div>
     </section>
   );

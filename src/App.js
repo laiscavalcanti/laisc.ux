@@ -13,6 +13,7 @@ const Home = lazy(() => import('./pages/Home'));
 const Projects = lazy(() => import('./pages/Projects'));
 const ProjectSingle = lazy(() => import('./pages/ProjectSingle.jsx'));
 const ProjectSelfCheckout = lazy(() => import('./pages/ProjectSelfCheckout.jsx'));
+const ProjectChallenge = lazy(() => import('./pages/ProjectChallenge.jsx'));
 
 
 
@@ -34,6 +35,10 @@ function App() {
 							<Route
 								path="projects/igc-ufmg"
 								element={<ProjectSelfCheckout />}
+							/>
+							<Route
+								path="projects/challenge-alura"
+								element={<ProjectChallenge />}
 							/>
 
 							<Route path="about" element={<About />} />
