@@ -44,19 +44,7 @@ const ProjectChallengeInfo = () => {
                     Alura. Idade média do público desenvolvedor (25 a 30 anos).
                   </span>
                 </div>
-                <div className="">
-                  <span className="font-bold py-8">Website: </span>
-                  <a
-                    className={
-                      "hover:underline hover:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer duration-300 ml-2"
-                    }
-                    aria-label="Project Website and Phone"
-                    target="_blank"
-                    href="https://www.igc.ufmg.br/"
-                  >
-                    www.igc.ufmg.br/
-                  </a>
-                </div>
+               
               </li>
             </ul>
           </div>
