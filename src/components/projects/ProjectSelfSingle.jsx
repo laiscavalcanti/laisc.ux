@@ -20,6 +20,7 @@ const ProjectSelfSingle = () => {
 							src={cover}
 							className="rounded-t-xl border-none"
 							alt="Single Project"
+							loading="lazy"
 						/>
 					</div>
 					<div className="text-center px-4 py-6">

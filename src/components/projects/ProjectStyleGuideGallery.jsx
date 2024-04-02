@@ -7,6 +7,7 @@ const ProjectStyleGuideGallery = () => {
         <img
           src={cover}
           className="w-full h-16 rounded-xl cursor-pointer shadow-lg sm:shadow-none"
+          loading="lazy"
         />
       </div>
     </div>

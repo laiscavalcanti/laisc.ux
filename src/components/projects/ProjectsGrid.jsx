@@ -40,7 +40,7 @@ const ProjectsGrid = () => {
           <Link to="/projects/seed-gov-mg" aria-label="Single Project">
             <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
               <div>
-                <img src={Image1} height={280} width={400} className="rounded-t-xl border-none" />
+                <img src={Image1} height={260} width={420} className="rounded-t-xl border-none" loading="lazy"/>
               </div>
               <div className="text-center px-4 py-6">
                 <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
@@ -67,7 +67,7 @@ const ProjectsGrid = () => {
           <Link to="/projects/igc-ufmg" aria-label="Single Project">
             <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
               <div>
-                <img src={Image2} height={280} className="rounded-t-xl border-none" />
+                <img src={Image2} height={260} width={420} className="rounded-t-xl border-none" loading="lazy" />
               </div>
               <div className="text-center px-4 py-6">
                 <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
@@ -94,7 +94,7 @@ const ProjectsGrid = () => {
             <Link to="/projects/challenge-alura" aria-label="Single Project">
             <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
               <div>
-                <img src={Image3} height={280} width={400} className="rounded-t-xl border-none" />
+                <img src={Image3} height={260} width={420} className="rounded-t-xl border-none" loading="lazy" />
               </div>
               <div className="text-center px-4 py-6">
                 <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
@@ -122,7 +122,7 @@ const ProjectsGrid = () => {
           <Link to="/projects/seed-gov-mg" aria-label="Single Project">
             <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
               <div>
-                <img src={StyleGuide} height={280} width={400} className="rounded-t-xl border-none" />
+                <img src={StyleGuide} height={260} width={400} className="rounded-t-xl border-none" />
               </div>
               <div className="text-center px-4 py-6">
                 <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">

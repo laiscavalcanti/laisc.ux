@@ -18,7 +18,7 @@ const ProjectSingle = ({ title, category, image }) => {
 						<img
 							src={image}
 							className="rounded-t-xl border-none"
-							
+							loading="lazy"
 						/>
 					</div>
 					<div className="text-center px-4 py-6">

@@ -227,6 +227,7 @@ const AppBanner = () => {
             src={activeTheme === "dark" ? developerLight : developerDark}
             alt="minha foto de rosto"
             className="w-2/3 rounded-lg h-[300px]"
+            loading="lazy"
           />
         </motion.div>
       </div>
