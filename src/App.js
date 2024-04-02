@@ -6,8 +6,6 @@ import AppFooter from "./components/shared/AppFooter";
 import AppHeader from "./components/shared/AppHeader";
 import "./css/App.css";
 import UseScrollToTop from "./hooks/useScrollToTop";
-import ProjectStyleGuide from "./pages/Style-Guide.jsx";
-
 const About = lazy(() => import("./pages/AboutMe"));
 const Contact = lazy(() => import("./pages/Contact.jsx"));
 const Home = lazy(() => import("./pages/Home"));
@@ -38,11 +36,6 @@ function App() {
                 path="projects/challenge-alura"
                 element={<ProjectChallenge />}
               />
-              <Route
-                path="projects/style-guide"
-                element={<ProjectStyleGuide />}
-              />
-
               <Route path="about" element={<About />} />
               <Route path="contact" element={<Contact />} />
             </Routes>

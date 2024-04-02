@@ -2,7 +2,6 @@ import { useState } from "react";
 import { FiMenu, FiMoon, FiSun, FiX } from "react-icons/fi";
 import { Link } from "react-router-dom";
 import useThemeSwitcher from "../../hooks/useThemeSwitcher";
-import HireMeModal from "../HireMeModal";
 import logoLight from "../../images/logo.svg";
 import logoDark from "../../images/logo.svg";
 import { motion } from "framer-motion";
@@ -176,13 +175,8 @@ const AppHeader = () => {
           </div>
         </div>
       </div>
-      {/* Hire me modal */}
-      <div>
-        {showModal ? (
-          <HireMeModal onClose={showHireMeModal} onRequest={showHireMeModal} />
-        ) : null}
-        {showModal ? showHireMeModal : null}
-      </div>
+
+     
     </motion.nav>
   );
 };
