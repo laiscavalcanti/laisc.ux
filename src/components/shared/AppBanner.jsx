@@ -1,7 +1,7 @@
 import useThemeSwitcher from "../../hooks/useThemeSwitcher";
 import { FiArrowDownCircle } from "react-icons/fi";
-import developerLight from "../../images/me22.jpg";
-import developerDark from "../../images/me22.jpg";
+import developerLight from "../../images/me22.webp";
+import developerDark from "../../images/me22.webp";
 import figma from "../../images/figma.png";
 import notion from "../../images/notion.png";
 import powerbi from "../../images/powerbi.png";
@@ -125,28 +125,28 @@ const AppBanner = () => {
                 src={figma}
                 width={25}
                 height={32}
-                alt="minha foto de rosto"
+                alt="logo"
                 className="w-2/3 rounded-lg m-1"
               ></img>
               <img
                 src={notion}
                 width={32}
                 height={32}
-                alt="minha foto de rosto"
+                alt="logo notion"
                 className="w-2/3 rounded-lg"
               ></img>
               <img
                 src={powerbi}
                 width={40}
                 height={45}
-                alt="minha foto de rosto"
+                alt="logo powerbi"
                 className="w-2/3 rounded-lg"
               ></img>
                 <img
                 src={figjam}
                 width={60}
                 height={25}
-                alt="minha foto de rosto"
+                alt="logo figjam"
                 className="w-2/3 rounded-lg"
               ></img>
             </div>
@@ -155,7 +155,7 @@ const AppBanner = () => {
                 src={webflow}
                 width={35}
                 height={25}
-                alt="minha foto de rosto"
+                alt="logo webflow"
                 className="w-2/3 rounded-lg"
               ></img>
             
@@ -163,21 +163,21 @@ const AppBanner = () => {
                 src={cu}
                 width={75}
                 height={20}
-                alt="minha foto de rosto"
+                alt="logo"
                 className="w-2/3 rounded-lg"
               ></img>
               <img
                 src={hotjar}
                 width={70}
                 height={20}
-                alt="minha foto de rosto"
+                alt="logo hotjar"
                 className="w-2/3 rounded-lg"
               ></img>
               <img
                 src={dove}
                 width={70}
                 height={20}
-                alt="minha foto de rosto"
+                alt="logo dovetail"
                 className="w-2/3 rounded-lg"
               ></img>
             </div>
@@ -186,28 +186,28 @@ const AppBanner = () => {
                 src={css}
                 width={30}
                 height={40}
-                alt="minha foto de rosto"
+                alt="logo css"
                 className="w-2/3 rounded-lg"
               ></img>
               <img
                 src={html}
                 width={30}
                 height={40}
-                alt="minha foto de rosto"
+                alt="logo html"
                 className="w-2/3 rounded-lg"
               ></img>
                <img
                 src={js}
                 width={30}
                 height={30}
-                alt="minha foto de rosto"
+                alt="logo js"
                 className="w-2/3 rounded-lg"
               ></img>
               <img
                 src={miro}
                 width={70}
                 height={25}
-                alt="minha foto de rosto"
+                alt="logo miro"
                 className="w-2/3 rounded-lg"
               ></img>
              
@@ -217,7 +217,7 @@ const AppBanner = () => {
       </div>
 
       <div className="w-[300px] h-[400px]">
-        <motion.div
+        <motion.div e
           initial={{ opacity: 0, y: -180 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ ease: "easeInOut", duration: 0.9, delay: 0.2 }}
@@ -227,7 +227,7 @@ const AppBanner = () => {
             src={activeTheme === "dark" ? developerLight : developerDark}
             alt="minha foto de rosto"
             className="w-2/3 rounded-lg h-[300px]"
-            loading="lazy"
+          
           />
         </motion.div>
       </div>
