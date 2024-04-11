@@ -26,7 +26,7 @@ const AppBanner = () => {
       transition={{ ease: "easeInOut", duration: 0.9, delay: 0.2 }}
       className="flex flex-col sm:justify-between items-center sm:flex-row mt-2"
     >
-      <div className="w-full md:w-1/3 text-left">
+      <div className="w-full md:w-2/3 text-left">
         <motion.h1
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -64,51 +64,52 @@ const AppBanner = () => {
         >
           com 5 anos de experiência
         </motion.p>
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{
-            ease: "easeInOut",
-            duration: 0.9,
-            delay: 0.3,
-          }}
-          className="flex justify-center sm:block"
-        >
-          <a
-            download="cv-lais-sousa-ux.pdf"
-            href="/files/cv-lais-sousa-ux.pdf"
-            className="font-general-medium flex justify-center items-center w-36 sm:w-48 mt-12 mb-6 sm:mb-6 text-lg border border-indigo-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-lg bg-button focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
-            aria-label="Download Resume"
+        <div className="flex flex-row sm:flex-col">
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{
+              ease: "easeInOut",
+              duration: 0.9,
+              delay: 0.3,
+            }}
+            className="flex justify-center sm:block"
           >
-            <FiArrowDownCircle className="mr-2 sm:mr-3 h-5 w-5 sm:w-6 sm:h-6 duration-100"></FiArrowDownCircle>
-            <span className="text-sm sm:text-lg font-general-medium duration-100 ">
-              Download CV
-            </span>
-          </a>
-        </motion.div>
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{
-            ease: "easeInOut",
-            duration: 0.9,
-            delay: 0.3,
-          }}
-          className="flex justify-center sm:block"
-        >
-          <a
-            download="cv-lais-sousa-ux.pdf"
-            href="/files/Carta_de_recomendacao_-_Lais_Cavalcante.pdf"
-            className="font-general-medium flex justify-center items-center w-72 sm:w-72 sm:mt-6 mb-6 sm:mb-0 text-lg border border-indigo-200 dark:border-ternary-dark py-2.5 sm:py-3 shadow-lg rounded-lg btn-yellow focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
-            aria-label="Carta de Recomendação"
+            <a
+              download="curriculo-lais-sousa-ux-product-designer.docx"
+              href="/files/curriculo-lais-sousa-ux-product-designer.docx"
+              className="font-general-medium flex justify-center items-center w-36 sm:w-48 mt-12 mb-6 mr-2 sm:mr-2 sm:mb-6 text-lg border border-indigo-200 dark:border-ternary-dark py-2 shadow-lg rounded-lg bg-button focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
+              aria-label="Download Resume"
+            >
+              <FiArrowDownCircle className="h-5 w-5 sm:w-6 sm:h-6 duration-100"></FiArrowDownCircle>
+              <span className="text-sm sm:text-lg font-general-medium duration-100 ">
+                Download CV
+              </span>
+            </a>
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{
+              ease: "easeInOut",
+              duration: 0.9,
+              delay: 0.3,
+            }}
+            className="flex justify-center sm:block"
           >
-            <FiArrowDownCircle className="mr-2 sm:mr-3 h-5 w-5 sm:w-6 sm:h-6 duration-100"></FiArrowDownCircle>
-            <span className="text-sm sm:text-lg font-general-medium duration-100 ">
-              Carta de Recomendação
-            </span>
-          </a>
-        </motion.div>
-       
+            <a
+              download="cv-lais-sousa-ux.pdf"
+              href="/files/Carta_de_recomendacao_-_Lais_Cavalcante.pdf"
+              className="font-general-medium flex justify-center items-center px-4 mt-12 mb-6 sm:mb-6 text-lg border border-indigo-200 dark:border-ternary-dark py-2 sm:py-2 shadow-lg rounded-lg btn-yellow focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
+              aria-label="Carta de Recomendação"
+            >
+              <FiArrowDownCircle className="mr-2 sm:mr-3 h-5 w-5 sm:w-6 duration-100"></FiArrowDownCircle>
+              <span className="text-sm sm:text-lg font-general-medium duration-100 ">
+                Carta de Recomendação
+              </span>
+            </a>
+          </motion.div>
+        </div>
         <div className=" w-full hidden mt-8 sm:w-full dark:bg-card-icon light:bg-card-icon rounded-lg">
           <motion.div
             initial={{ opacity: 0 }}
@@ -118,7 +119,7 @@ const AppBanner = () => {
               duration: 0.9,
               delay: 0.3,
             }}
-            className="flex flex-row md:hidden  justify-between w-full sm:hidden dark:bg-card-icon light:bg-card-icon rounded-lg"
+            className="flex flex-row md:hidden justify-between w-full sm:hidden dark:bg-card-icon light:bg-card-icon rounded-lg"
           >
             <div className="flex flex-row md:hidden sm:hidden justify-between p-2 items-center">
               <img
@@ -142,7 +143,7 @@ const AppBanner = () => {
                 alt="logo powerbi"
                 className="w-2/3 rounded-lg"
               ></img>
-                <img
+              <img
                 src={figjam}
                 width={60}
                 height={25}
@@ -151,14 +152,14 @@ const AppBanner = () => {
               ></img>
             </div>
             <div className="flex flex-row w-full justify-between p-2 items-center">
-            <img
+              <img
                 src={webflow}
                 width={35}
                 height={25}
                 alt="logo webflow"
                 className="w-2/3 rounded-lg"
               ></img>
-            
+
               <img
                 src={cu}
                 width={75}
@@ -196,7 +197,7 @@ const AppBanner = () => {
                 alt="logo html"
                 className="w-2/3 rounded-lg"
               ></img>
-               <img
+              <img
                 src={js}
                 width={30}
                 height={30}
@@ -210,24 +211,23 @@ const AppBanner = () => {
                 alt="logo miro"
                 className="w-2/3 rounded-lg"
               ></img>
-             
             </div>
           </motion.div>
         </div>
       </div>
 
       <div className="w-[300px] h-[400px]">
-        <motion.div e
+        <motion.div
+          e
           initial={{ opacity: 0, y: -180 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ ease: "easeInOut", duration: 0.9, delay: 0.2 }}
-          className="w-2/3 sm:w-2/3 text-right float-right sm:mt-0"
+          className="w-1/3 sm:w-2/3 text-right float-right sm:mt-0"
         >
           <img
             src={activeTheme === "dark" ? developerLight : developerDark}
             alt="minha foto de rosto"
-            className="w-2/3 rounded-lg h-[300px]"
-          
+            className="w-1/3 rounded-lg h-[300px]"
           />
         </motion.div>
       </div>
