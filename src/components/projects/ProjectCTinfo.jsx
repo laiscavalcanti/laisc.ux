@@ -1,5 +1,5 @@
 
-import video from "../../images/ct-video.mp4";
+import video from "../../images/ct-video2.mp4";
 import { motion } from "framer-motion";
 
 const ProjectCTInfo = () => {
