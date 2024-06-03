@@ -3,6 +3,7 @@ import Image1 from "../../images/img1-2.png";
 import Image2 from "../../images/mockup.png";
 import Image3 from "../../images/alurabanks.png";
 import Image4 from "../../images/ct-header.png";
+import Image5 from "../../images/cover2.png";
 import StyleGuide from "../../images/cover-sg.jpg";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -28,7 +29,33 @@ const ProjectsGrid = () => {
 
       <div className="mt-10 sm:mt-16"></div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 mt-6 sm:gap-10">
+        
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 mt-6 sm:gap-10">
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1, delay: 1 }}
+          transition={{
+            ease: "easeInOut",
+            duration: 0.7,
+            delay: 0.15,
+          }}
+        >
+          <Link to="/projects/trevo-digital" aria-label="Single Project">
+            <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
+              <div>
+                <img src={Image5} height={260} width={420} className="rounded-t-xl border-none" loading="lazy"/>
+              </div>
+              <div className="text-center px-4 py-6">
+                <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
+                Design de Dashboard Escalável e Intuitivo para Trevo Digital
+                </p>
+                <span className="text-lg text-ternary-dark dark:text-ternary-light2">
+                  Dashboard e Prototipação
+                </span>
+              </div>
+            </div>
+          </Link>
+        </motion.div>
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1, delay: 1 }}
@@ -54,6 +81,7 @@ const ProjectsGrid = () => {
             </div>
           </Link>
         </motion.div>
+ 
  
         <motion.div
           initial={{ opacity: 0 }}

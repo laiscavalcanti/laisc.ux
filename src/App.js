@@ -6,6 +6,7 @@ import AppFooter from "./components/shared/AppFooter";
 import AppHeader from "./components/shared/AppHeader";
 import "./css/App.css";
 import UseScrollToTop from "./hooks/useScrollToTop";
+import ProjectTrevo from "./pages/ProjectTrevo.jsx";
 const About = lazy(() => import("./pages/AboutMe"));
 const Contact = lazy(() => import("./pages/Contact.jsx"));
 const Home = lazy(() => import("./pages/Home"));
@@ -40,6 +41,10 @@ function App() {
               <Route
                 path="projects/cryptotracker"
                 element={<ProjectCT/>}
+              />
+               <Route
+                path="projects/trevo-digital"
+                element={<ProjectTrevo/>}
               />
               <Route path="about" element={<About />} />
               <Route path="contact" element={<Contact />} />

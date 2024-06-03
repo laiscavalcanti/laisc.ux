@@ -77,7 +77,7 @@ const AppBanner = () => {
           >
             <a
               download="curriculo-lais-sousa-ux-product-designer.docx"
-              href="/files/curriculo-lais-sousa-ux-product-designer.docx"
+              href="/files/cv-lais-sousa-uxui.pdf"
               className="font-general-medium flex justify-center items-center w-36 sm:w-48 mt-12 mb-6 mr-2 sm:mr-2 sm:mb-6 text-lg border border-indigo-200 dark:border-ternary-dark py-2 shadow-lg rounded-lg bg-button focus:ring-1 focus:ring-indigo-900 hover:bg-indigo-500 text-gray-500 hover:text-white duration-500"
               aria-label="Download Resume"
             >
