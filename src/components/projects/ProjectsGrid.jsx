@@ -4,7 +4,7 @@ import Image2 from "../../images/mockup.png";
 import Image3 from "../../images/alurabanks.png";
 import Image4 from "../../images/ct-header.png";
 import Image5 from "../../images/cover2.png";
-import Image6 from "../../images/covermodelo.png";
+import Image6 from "../../images/covermodelo2.png";
 import StyleGuide from "../../images/cover-sg.jpg";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
