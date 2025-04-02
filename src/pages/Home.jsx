@@ -3,6 +3,7 @@ import AppBanner from "../components/shared/AppBanner";
 import ProjectsGrid from "../components/projects/ProjectsGrid";
 import { ProjectsProvider } from "../context/ProjectsContext";
 import Button from "../components/reusable/Button";
+import feedback from "../images/frame3.jpg";
 
 const Home = () => {
   return (
@@ -22,10 +23,18 @@ const Home = () => {
           <Button title="Mais projetos" />
         </Link>
       </div>
-      <div className="mt-8 sm:mt-10 flex justify-center">
-        <p className="font-general-medium text-left text-3xl sm:text-4xl font-medium text-primary-dark dark:text-primary-light mt-14 sm:mt-20 mb-7">
+      <div className="mt-8 w-full md:w-2/3 sm:gap-10 ">
+        <p className="font-general-medium text-center text-3xl sm:text-4xl font-medium text-primary-dark dark:text-primary-light mt-14 sm:mt-20 mb-7">
           Feedbacks
         </p>
+		<div>
+                <img
+                  src={feedback}
+                 
+                  className="rounded-t-xl border-none"
+                  loading="lazy"
+                />
+              </div>
       </div>
 
       <div className="mt-8 sm:mt-10 flex justify-center">

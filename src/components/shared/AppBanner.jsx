@@ -62,7 +62,7 @@ const AppBanner = () => {
           }}
           className="font-general-medium mt-2 text-xl md:text-xl lg:text-xl xl:text-xl text-center sm:text-left leading-normal text-gray-500 dark:text-gray-200"
         >
-          com 5 anos de experiência
+          com 6 anos de experiência
         </motion.p>
         <div className="flex flex-row sm:flex-col">
           <motion.div
