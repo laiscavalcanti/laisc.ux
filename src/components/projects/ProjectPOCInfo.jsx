@@ -48,16 +48,16 @@ const ProjectPOCInfo = () => {
               </p>
             </div>
             <div className=" dark:text-ternary-light py-8">
-              <span className="font-medium  py-8">Figma: </span>
+              <span className="font-medium  py-8">Notion: </span>
               <a
                 className={
                   "hover:underline hover:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer duration-300 ml-2"
                 }
                 aria-label="Project Website and Phone"
                 target="_blank"
-                href="https://bit.ly/3TlA5Ux"
+                href="https://encurtador.com.br/VgD6K"
               >
-                https://bit.ly/casemodelo
+                https://encurtador.com.br/VgD6K
               </a>
             </div>
           </div>
@@ -86,7 +86,7 @@ const ProjectPOCInfo = () => {
             <br></br>
             <a
               target="_blank"
-              href="https://bit.ly/3TlA5Ux"
+              href="https://encurtador.com.br/VgD6K"
               className={
                 "hover:underline hover:text-indigo-500 dark:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer duration-300"
               }

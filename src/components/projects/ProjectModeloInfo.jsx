@@ -25,7 +25,7 @@ const ProjectModeloInfo = () => {
               <li className="font-general-regular py-8 text-ternary-dark dark:text-ternary-light">
                 <div className="">
                   <span className="font-bold py-8 ">Cliente:</span>
-                  <span className="ml-2 py-8 ">POC</span>
+                  <span className="ml-2 py-8 ">Startup</span>
                 </div>
               </li>
             </ul>
@@ -50,16 +50,16 @@ const ProjectModeloInfo = () => {
               </p>
             </div>
             <div className=" dark:text-ternary-light py-8">
-              <span className="font-medium  py-8">Figma: </span>
+              <span className="font-medium  py-8">Notion: </span>
               <a
                 className={
                   "hover:underline hover:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer duration-300 ml-2"
                 }
                 aria-label="Project Website and Phone"
                 target="_blank"
-                href="http://bit.ly/3Zv7gbN"
+                href="https://bit.ly/4kXD6Gm"
               >
-                https://bit.ly/painel-de-monitoramento
+                https://bit.ly/casemodelo
               </a>
             </div>
           </div>
@@ -89,7 +89,7 @@ const ProjectModeloInfo = () => {
             <br></br>
             <a
               target="_blank"
-              href="http://bit.ly/3Zv7gbN"
+              href="https://sedate-narwhal-ad8.notion.site/Case-Modelo-f80033d6412442f792005eb54230b6b6"
               className={
                 "hover:underline hover:text-indigo-500 dark:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer duration-300"
               }
