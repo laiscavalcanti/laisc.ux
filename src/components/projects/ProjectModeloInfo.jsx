@@ -57,7 +57,7 @@ const ProjectModeloInfo = () => {
                 }
                 aria-label="Project Website and Phone"
                 target="_blank"
-                href="https://bit.ly/casemodelo"
+                href="http://bit.ly/3Zv7gbN"
               >
                 https://bit.ly/casemodelo
               </a>
