@@ -89,7 +89,7 @@ const ProjectModeloInfo = () => {
             <br></br>
             <a
               target="_blank"
-              href="https://rune-raptor-9c5.notion.site/Case-Modelo-f80033d6412442f792005eb54230b6b6"
+              href="http://bit.ly/3Zv7gbN"
               className={
                 "hover:underline hover:text-indigo-500 dark:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer duration-300"
               }
