@@ -8,6 +8,7 @@ import "./css/App.css";
 import UseScrollToTop from "./hooks/useScrollToTop";
 import ProjectTrevo from "./pages/ProjectTrevo.jsx";
 import ProjectModelo from "./pages/ProjectModelo.jsx";
+import ProjectPOC from "./pages/ProjectPOC.jsx";
 const About = lazy(() => import("./pages/AboutMe"));
 const Contact = lazy(() => import("./pages/Contact.jsx"));
 const Home = lazy(() => import("./pages/Home"));
@@ -50,6 +51,10 @@ function App() {
                  <Route
                 path="projects/case-modelo"
                 element={<ProjectModelo/>}
+              />          
+                 <Route
+                path="projects/painel-de-monitoramento"
+                element={<ProjectPOC/>}
               />
               <Route path="about" element={<About />} />
               <Route path="contact" element={<Contact />} />

@@ -25,7 +25,7 @@ const ProjectModeloInfo = () => {
               <li className="font-general-regular py-8 text-ternary-dark dark:text-ternary-light">
                 <div className="">
                   <span className="font-bold py-8 ">Cliente:</span>
-                  <span className="ml-2 py-8 ">Startup</span>
+                  <span className="ml-2 py-8 ">Facilit Tecnologia</span>
                 </div>
               </li>
             </ul>
