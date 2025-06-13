@@ -25,7 +25,7 @@ const ProjectModeloInfo = () => {
               <li className="font-general-regular py-8 text-ternary-dark dark:text-ternary-light">
                 <div className="">
                   <span className="font-bold py-8 ">Cliente:</span>
-                  <span className="ml-2 py-8 ">Facilit Tecnologia</span>
+                  <span className="ml-2 py-8 ">POC</span>
                 </div>
               </li>
             </ul>
@@ -59,7 +59,7 @@ const ProjectModeloInfo = () => {
                 target="_blank"
                 href="http://bit.ly/3Zv7gbN"
               >
-                https://bit.ly/casemodelo
+                https://bit.ly/painel-de-monitoramento
               </a>
             </div>
           </div>
