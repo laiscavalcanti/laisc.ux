@@ -1,10 +1,22 @@
 export const aboutMeData = [
   {
     id: 1,
-    bio: "Sou Laís Sousa e Designer UX/UI há 5 anos. Sou Formada em Análise e Desenvolvimento de Sistemas pela Universidade Estadual de Ciências e Saúde de Alagoas (UNCISAL) e também sou licenciada em Português pela Universidade Federal de Alagoas (UFAL).",
+    bio: "Sou UX/Product Designer com mais de 6 anos de experiência em design de produtos digitais, atuando de ponta a ponta: da pesquisa com usuários à entrega de interfaces finais, sempre com foco na experiência, nos objetivos de negócio e na viabilidade técnica.",
   },
   {
     id: 2,
-    bio: "Na Alura, faço parte do time de Design UX/UI, onde crio fluxos, testes, regras de negócios e pesquisas para a Alura para Empresas focada em B2B, um produto voltado para empresas que querem capacitar seus colaboradores em tecnologia. Tenho um perfil multidisciplinar e apaixonado por resolver problemas dos usuários, integrando as áreas de UX, front-end e design. Além disso, tenho experiência em setor público, tendo trabalhado como estagiária de tecnologia da informação na agência de licitação do Governo de Alagoas - AMGESP e como Designer UX em um projeto do SEED GOV para a pasta de segurança do Governo de Minas Gerais. Meu objetivo é continuar aprendendo e evoluindo na área de UX e Produto, contribuindo para projetos que gerem impacto positivo nas empresas e na sociedade.",
+    bio: "Tenho formação em Análise e Desenvolvimento de Sistemas, o que me ajuda a ter uma boa comunicação com times de desenvolvimento e a pensar em soluções que sejam não só desejáveis, mas também viáveis tecnicamente.",
+  },
+  {
+    id: 3,
+    bio: "Atualmente trabalho na Facilit Tecnologia, colaborando com governos municipais, estaduais e federal em projetos relacionados a dados públicos, Power BI, Inteligência Artificial e transformação digital. No dia a dia, estou em contato direto com clientes, times de produto, desenvolvimento e dados, ajudando a traduzir necessidades complexas em soluções simples, acessíveis e usáveis.",
+  },
+  {
+    id: 4,
+    bio: "Antes disso, atuei na Alura, onde aprofundei meu repertório com educação, tecnologia e comunidades digitais, além de ter passado por projetos freelancers em diferentes segmentos, o que me trouxe uma visão versátil e estratégica de mercado.",
+  },
+  {
+    id: 5,
+    bio: "O que me move é entender contextos, ouvir as pessoas certas e criar experiências que realmente façam sentido — tanto para quem usa quanto para quem constrói.",
   },
 ];

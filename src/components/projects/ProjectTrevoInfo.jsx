@@ -60,7 +60,7 @@ const ProjectTrevoInfo = () => {
                 target="_blank"
                 href="https://bit.ly/case-trevo"
               >
-                https://bit.ly/case-trevo
+                 https://bit.ly/case-trevo
               </a>
             </div>
           </div>

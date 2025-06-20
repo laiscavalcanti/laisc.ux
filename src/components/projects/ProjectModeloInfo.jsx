@@ -59,7 +59,7 @@ const ProjectModeloInfo = () => {
                 target="_blank"
                 href="https://bit.ly/4kXD6Gm"
               >
-                https://bit.ly/casemodelo
+               👉 https://bit.ly/casemodelo
               </a>
             </div>
           </div>
@@ -94,7 +94,7 @@ const ProjectModeloInfo = () => {
                 "hover:underline hover:text-indigo-500 dark:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer duration-300"
               }
             >
-              Case Modelo
+              👉 Case Modelo
             </a>
           </p>
           

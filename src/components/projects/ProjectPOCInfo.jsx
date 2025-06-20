@@ -57,7 +57,7 @@ const ProjectPOCInfo = () => {
                 target="_blank"
                 href="https://encurtador.com.br/VgD6K"
               >
-                https://encurtador.com.br/VgD6K
+                👉 https://encurtador.com.br/VgD6K
               </a>
             </div>
           </div>
@@ -91,7 +91,7 @@ const ProjectPOCInfo = () => {
                 "hover:underline hover:text-indigo-500 dark:text-indigo-500 dark:hover:text-indigo-400 cursor-pointer duration-300"
               }
             >
-              Painel de Monitoramento - MPOR
+              👉 Painel de Monitoramento - MPOR
             </a>
           </p>
         </div>
