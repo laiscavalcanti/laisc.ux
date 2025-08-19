@@ -30,37 +30,7 @@ const ProjectsGrid = () => {
       <div className="mt-10 sm:mt-16"></div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 mt-6 sm:gap-10">
-         <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1, delay: 1 }}
-          transition={{
-            ease: "easeInOut",
-            duration: 0.7,
-            delay: 0.15,
-          }}
-        >
-          <Link to="/projects/calender" aria-label="Case Modelo">
-            <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
-              <div>
-                <img
-                  src={calender}
-                  height={260}
-                  width={420}
-                  className="rounded-t-xl border-none"
-                  loading="lazy"
-                />
-              </div>
-              <div className="text-center px-4 py-6">
-                <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
-                  Gestão de Demandas por Prazo
-                </p>
-                <span className="text-lg text-ternary-dark dark:text-ternary-light2">
-                  UX/UI, Pesquisa, Prototipação
-                </span>
-              </div>
-            </div>
-          </Link>
-        </motion.div>
+         
        
         <motion.div
           initial={{ opacity: 0 }}
@@ -93,37 +63,7 @@ const ProjectsGrid = () => {
             </div>
           </Link>
         </motion.div>
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1, delay: 1 }}
-          transition={{
-            ease: "easeInOut",
-            duration: 0.7,
-            delay: 0.15,
-          }}
-        >
-          <Link to="projects/painel-de-monitoramento" aria-label="Painel de Monitoramento">
-            <div className="rounded-xl shadow-lg hover:shadow-xl cursor-pointer mb-10 sm:mb-0 bg-secondary-light dark:bg-ternary-dark">
-              <div>
-                <img
-                  src={Image7}
-                  height={260}
-                  width={420}
-                  className="rounded-t-xl border-none"
-                  loading="lazy"
-                />
-              </div>
-              <div className="text-center px-4 py-6">
-                <p className="font-general-medium text-base md:text-base sm:text-base text-ternary-dark dark:text-ternary-light2 mb-2">
-                Prova de Conceito (POC) de um dashboard interativo para um Ministério do Governo Federal
-                </p>
-                <span className="text-lg text-ternary-dark dark:text-ternary-light2">
-                  UX/UI, Pesquisa, Prototipação
-                </span>
-              </div>
-            </div>
-          </Link>
-        </motion.div>
+      
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1, delay: 1 }}
